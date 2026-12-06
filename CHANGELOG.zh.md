@@ -10,6 +10,13 @@
 <img alt="Mousio AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v3.3.1](https://github.com/jaywcjlove/mousio/releases/tag/v3.3.1)
+
+1. 修复：确保“更多应用”菜单中的图标正常显示。
+2. 修复：MousioHint 未运行提示改为红色显示。
+3. 修复：修复菜单栏按钮图标出现时的抖动问题。
+4. 修复：修复菜单栏国际化显示问题。
+
 ## [v3.3.0](https://github.com/jaywcjlove/mousio/releases/tag/v3.3.0)
 
 1. feat: 新增光标移动统计

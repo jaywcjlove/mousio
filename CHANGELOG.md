@@ -10,6 +10,13 @@ Changelog
 <img alt="Mousio AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v3.3.1](https://github.com/jaywcjlove/mousio/releases/tag/v3.3.1)
+
+1. fix: Keep more-apps menu icons visible. 
+2. fix: Show the MousioHint not-running prompt in red. 
+3. fix: Fix jitter on appearance of menu bar button icons. 
+4. fix: fix internationalization display issue on menu bar. 
+
 ## [v3.3.0](https://github.com/jaywcjlove/mousio/releases/tag/v3.3.0)
 
 1. feat: add cursor movement statistics
