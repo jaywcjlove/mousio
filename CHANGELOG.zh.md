@@ -10,6 +10,13 @@
 <img alt="Mousio AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v4.0.0](https://github.com/jaywcjlove/mousio/releases/tag/v4.0.0)
+
+1. feat: 将匹配的网格单元进一步细分，并立即应用双击速度设置。
+2. feat: 为网格、键盘鼠标、启动台和精确匹配操作添加系统提示音。
+3. feat: 精确匹配网格后，支持使用方向键移动光标。
+4. fix: 按下 C 键后，不再默认启用网格模式。
+
 ## [v3.3.1](https://github.com/jaywcjlove/mousio/releases/tag/v3.3.1)
 
 1. 修复：确保“更多应用”菜单中的图标正常显示。

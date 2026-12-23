@@ -10,6 +10,13 @@ Changelog
 <img alt="Mousio AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v4.0.0](https://github.com/jaywcjlove/mousio/releases/tag/v4.0.0)
+
+1. feat: Subdivide a matched grid cell and apply double-tap speed immediately.
+2. feat: Play system sounds for grid, keyboard mouse, Launchpad, and exact match.
+3. feat: Move the cursor with direction keys after an exact grid match.
+4. fix: Do not enable grid mode by default after pressing C.
+
 ## [v3.3.1](https://github.com/jaywcjlove/mousio/releases/tag/v3.3.1)
 
 1. fix: Keep more-apps menu icons visible. 
