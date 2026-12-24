@@ -29,9 +29,11 @@
 
 同时，这也是一款专为键盘操作设计的无障碍辅助工具，既适合希望减少鼠标依赖、提升键盘操作效率的用户，也适合运动功能受限、行动不便、肢体震颤、关节炎、重复性劳损（RSI）以及其他使用鼠标或触控板感到困难、不适或疼痛的用户，让电脑操作更加简单、灵活。
 
-![Mousio 1](./assets/mousio3.gif)
+![Mousio 3](./assets/mousio3.gif)
 
-![Mousio 1](./assets/mousio4.gif)
+![Mousio 4](./assets/mousio4.gif)
+
+![Mousio 5](./assets/mousio5.gif)
 
 ![Mousio 1](./assets/screenshots-5.png)
 

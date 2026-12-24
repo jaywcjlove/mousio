@@ -29,9 +29,11 @@ Enjoy a keyboard-only experience without the need for a mouse or trackpad. Quick
 
 At the same time, it is an accessibility tool designed specifically for keyboard-based interaction. It is ideal for users who want to reduce their reliance on a mouse and improve keyboard efficiency, as well as users with limited mobility, motor impairments, hand tremors, arthritis, repetitive strain injuries (RSI), or other conditions that make using a mouse or trackpad difficult, uncomfortable, or painful—making computer interaction simpler and more flexible.
 
-![Mousio 1](./assets/mousio3.gif)
+![Mousio 3](./assets/mousio3.gif)
 
-![Mousio 1](./assets/mousio4.gif)
+![Mousio 4](./assets/mousio4.gif)
+
+![Mousio 5](./assets/mousio5.gif)
 
 ![Mousio 1](./assets/screenshots-5.png)
 
