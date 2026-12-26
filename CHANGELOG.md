@@ -10,6 +10,15 @@ Changelog
 <img alt="Mousio AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v3.5.0](https://github.com/jaywcjlove/mousio/releases/tag/v3.5.0)
+
+1. feat: Allow enabling grid keys from the shortcuts page
+2. feat: Support customizing grid and exit keys, and warn about shortcut conflicts
+3. feat: Left-click the matched grid cell after locating it
+4. fix: Fix keyboard and mouse mode in fullscreen apps
+5. fix: Disable subdivision and arrow-key movement when auto-hide grid is enabled
+6. fix: Use Letter Color for unmatched grid letters before input
+
 ## [v3.4.0](https://github.com/jaywcjlove/mousio/releases/tag/v3.4.0)
 
 1. feat: Subdivide a matched grid cell and apply double-tap speed immediately.

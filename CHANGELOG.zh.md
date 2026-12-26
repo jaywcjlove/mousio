@@ -10,6 +10,15 @@
 <img alt="Mousio AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v3.5.0](https://github.com/jaywcjlove/mousio/releases/tag/v3.5.0)
+
+1. feat: 支持在快捷键页面自定义启用宫格键
+2. feat: 支持自定义宫格键和退出键，并在快捷键冲突时显示提醒
+3. feat: 定位后自动左键点击匹配的宫格单元格
+4. fix: 修复应用全屏模式下无法使用键鼠模式的问题
+5. fix: 启用宫格自动隐藏时，关闭细分和方向键移动功能
+6. fix: 输入前，未匹配的宫格字母使用 Letter Color 颜色
+
 ## [v3.4.0](https://github.com/jaywcjlove/mousio/releases/tag/v3.4.0)
 
 1. feat: 将匹配的网格单元进一步细分，并立即应用双击速度设置。
